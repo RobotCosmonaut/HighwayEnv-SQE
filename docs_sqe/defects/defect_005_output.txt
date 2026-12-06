@@ -1,0 +1,30 @@
+D005: policy_frequency = 0 raises ZeroDivisionError
+Generated: 2026-12-05 16:22:52
+Commit:    81e1ab251d14e1b162fdf051009b529bcb8a5ff0
+Platform:  Windows-11-10.0.26300-SP0, Python 3.14.9, gymnasium 1.4.0
+Input:     highway-v0, policy_frequency = 0, one step
+Expected:  Rejected with an error identifying policy_frequency (S5.1)
+------------------------------------------------------------------------------
+Observed:
+Environment created without error; stepping once.
+Traceback (most recent call last):
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\scripts_sqe\reproduce_found_defects.py", line 263, in run
+    fn()
+    ~~^^
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\scripts_sqe\reproduce_found_defects.py", line 109, in d005
+    env.step(IDLE)
+    ~~~~~~~~^^^^^^
+  File "C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\wrappers\common.py", line 424, in step
+    return super().step(action)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\core.py", line 342, in step
+    return self.env.step(action)
+           ~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\wrappers\common.py", line 293, in step
+    result = env_step_passive_checker(self.env, action)
+  File "C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\utils\passive_env_checker.py", line 298, in env_step_passive_checker
+    result = env.step(action)
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\envs\common\abstract.py", line 276, in step
+    self.time += 1 / self.config["policy_frequency"]
+                 ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero

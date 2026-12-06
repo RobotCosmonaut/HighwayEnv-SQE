@@ -23,19 +23,17 @@ def test_s1_2_zero_ramp_vehicle_only():
     assert other_vehicle_count(env, FIXED) == 0
 
 
-@pytest.mark.parametrize("c", [1, 3, 20])
-def test_s1_3_within_capacity(c):
-    """M-S1.3 {c : c in I and 0 < c <= road_cap} -> c highway vehicles created."""
+@pytest.mark.parametrize("c", [
+    1,
+    3,
+    pytest.param(50, marks=pytest.mark.xfail(
+        reason="D011: vehicles above road capacity silently dropped", strict=True)),
+])
+def test_s1_3_positive_count(c):
+    """M-S1.3 {c : c in I and c > 0} -> c other vehicles on the road (excluding ramp vehicle).
+
+    50 is a large representative: it checks that a valid but large count is honored.
+    """
     env = make_env(MERGE, vehicles_count=c)
     assert other_vehicle_count(env, FIXED) == c
-
-
-@pytest.mark.xfail(reason="D011: vehicles above road capacity silently dropped", strict=True)
-@pytest.mark.parametrize("c", [50, 100])
-def test_s1_4_exceeds_capacity(c):
-    """M-S1.4 {c : c in I and c > road_cap} -> c highway vehicles created, or rejected."""
-    try:
-        env = make_env(MERGE, vehicles_count=c)
-    except ValueError:
-        return  # rejected with an error: acceptable
-    assert other_vehicle_count(env, FIXED) == c
+    assert all(v.on_road for v in env.unwrapped.road.vehicles)

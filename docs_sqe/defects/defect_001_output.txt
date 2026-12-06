@@ -1,0 +1,43 @@
+D001: Single target speed raises IndexError
+Generated: 2026-12-05 16:22:52
+Commit:    81e1ab251d14e1b162fdf051009b529bcb8a5ff0
+Platform:  Windows-11-10.0.26300-SP0, Python 3.14.9, gymnasium 1.4.0
+Input:     highway-v0, action.target_speeds = [25]
+Expected:  Constant target speed of 25 m/s; FASTER and SLOWER have no effect (S6.2)
+------------------------------------------------------------------------------
+Observed:
+C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py:335: RuntimeWarning: invalid value encountered in scalar divide
+  x = (speed - self.target_speeds[0]) / (
+C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py:338: RuntimeWarning: invalid value encountered in cast
+  return np.int64(
+Traceback (most recent call last):
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\scripts_sqe\reproduce_found_defects.py", line 263, in run
+    fn()
+    ~~^^
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\scripts_sqe\reproduce_found_defects.py", line 68, in d001
+    make("highway-v0", **speeds([25]))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\scripts_sqe\reproduce_found_defects.py", line 30, in make
+    env = gym.make(env_id, config=config)
+  File "C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py", line 738, in make
+    env = env_creator(**env_spec_kwargs)  # ty:ignore[call-top-callable]
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\envs\common\abstract.py", line 91, in __init__
+    self.reset()
+    ~~~~~~~~~~^^
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\envs\common\abstract.py", line 241, in reset
+    self._reset()
+    ~~~~~~~~~~~^^
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\envs\highway_env.py", line 57, in _reset
+    self._create_vehicles()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\envs\highway_env.py", line 87, in _create_vehicles
+    vehicle = self.action_type.vehicle_class(
+        self.road, vehicle.position, vehicle.heading, vehicle.speed
+    )
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py", line 293, in __init__
+    self.target_speed = self.index_to_speed(self.speed_index)
+                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py", line 324, in index_to_speed
+    return self.target_speeds[index]
+           ~~~~~~~~~~~~~~~~~~^^^^^^^
+IndexError: index -9223372036854775808 is out of bounds for axis 0 with size 1

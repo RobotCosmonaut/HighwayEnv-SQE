@@ -18,20 +18,17 @@ def test_s1_2_zero_no_other_vehicles():
     assert other_vehicle_count(env) == 0
 
 
-@pytest.mark.parametrize("c", [1, 50, 450])
-def test_s1_3_within_road_length(c):
-    """H-S1.3 {c : c in I and 0 < c <= len_max} -> c other vehicles, all on the road."""
+@pytest.mark.parametrize("c", [
+    1,
+    50,
+    pytest.param(2000, marks=pytest.mark.xfail(
+        reason="D010: vehicles placed beyond the end of the 10,000 m road", strict=True)),
+])
+def test_s1_3_positive_count(c):
+    """H-S1.3 {c : c in I and c > 0} -> c other vehicles, all on the road.
+
+    2000 is a large representative: it checks that a valid but large count is honored.
+    """
     env = make_env(HIGHWAY, vehicles_count=c)
     assert other_vehicle_count(env) == c
-    assert all(v.on_road for v in env.unwrapped.road.vehicles)
-
-
-@pytest.mark.xfail(reason="D010: vehicles placed beyond the end of the 10,000 m road", strict=True)
-@pytest.mark.parametrize("c", [500, 2000])
-def test_s1_4_exceeds_road_length(c):
-    """H-S1.4 {c : c in I and c > len_max} -> c vehicles on the road, or rejected."""
-    try:
-        env = make_env(HIGHWAY, vehicles_count=c)
-    except ValueError:
-        return  # rejected with an error: acceptable
     assert all(v.on_road for v in env.unwrapped.road.vehicles)

@@ -1,0 +1,146 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.9, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\dennyr\anaconda3\envs\highway-sqe\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\dennyr\Projects\HighwayEnv-SQE
+configfile: pyproject.toml
+collecting ... collected 105 items
+
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_1_non_positive_rejected[0-1] XFAIL [  0%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_1_non_positive_rejected[-5-1] XFAIL [  1%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_1_non_positive_rejected[0-10] XFAIL [  2%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_2_within_one_step[0.5-1] PASSED [  3%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_2_within_one_step[1.0-1] PASSED [  4%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_2_within_one_step[0.2-5] PASSED [  5%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_2_within_one_step[2-0.5] PASSED [  6%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_2_within_one_step[4-0.25] PASSED [  7%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[1.0001-1] PASSED [  8%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[2.5-1] PASSED [  9%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[40-1] PASSED [ 10%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[0.5-4] PASSED [ 11%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[10-0.5] PASSED [ 12%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[1-3] PASSED [ 13%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[1-5] PASSED [ 14%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[2-10] PASSED [ 15%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[1-10] XFAIL [ 16%]
+tests_sqe/partition/lower_tier/highway/test_duration.py::test_s4_3_beyond_one_step[1-15] XFAIL [ 17%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_1_non_positive_rejected[0] XFAIL [ 18%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_1_non_positive_rejected[-1] XFAIL [ 19%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_1_non_positive_rejected[-13] XFAIL [ 20%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_2_single_lane_no_lane_changes PASSED [ 20%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_3_multi_lane[2] PASSED [ 21%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_3_multi_lane[3] PASSED [ 22%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_3_multi_lane[4] PASSED [ 23%]
+tests_sqe/partition/lower_tier/highway/test_lanes_count.py::test_s3_3_multi_lane[6] PASSED [ 24%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_1_non_positive_rejected[0] XFAIL [ 25%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_1_non_positive_rejected[-1] XFAIL [ 26%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_2_divides_15[1] PASSED [ 27%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_2_divides_15[2.5] PASSED [ 28%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_2_divides_15[3] PASSED [ 29%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_2_divides_15[5] PASSED [ 30%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_2_divides_15[15] PASSED [ 31%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_3_non_divisor_below_15[2] XFAIL [ 32%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_3_non_divisor_below_15[4] XFAIL [ 33%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_3_non_divisor_below_15[7] XFAIL [ 34%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_4_above_15[20] XFAIL [ 35%]
+tests_sqe/partition/lower_tier/highway/test_policy_frequency.py::test_s5_4_above_15[30] XFAIL [ 36%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_1_empty_rejected XFAIL [ 37%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_2_single_speed_constant[3] XFAIL [ 38%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_2_single_speed_constant[4] XFAIL [ 39%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_3_increasing_even[v0] PASSED [ 40%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_3_increasing_even[v1] PASSED [ 40%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_3_increasing_even[v2] PASSED [ 41%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_4_increasing_uneven[v0] XFAIL [ 42%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_4_increasing_uneven[v1] XFAIL [ 43%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_5_not_increasing_rejected[v0] XFAIL [ 44%]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_5_not_increasing_rejected[v1] XFAIL [ 45%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_count.py::test_s1_1_negative_rejected[-1] XFAIL [ 46%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_count.py::test_s1_1_negative_rejected[-14] XFAIL [ 47%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_count.py::test_s1_2_zero_no_other_vehicles PASSED [ 48%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_count.py::test_s1_3_positive_count[1] PASSED [ 49%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_count.py::test_s1_3_positive_count[50] PASSED [ 50%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_count.py::test_s1_3_positive_count[2000] XFAIL [ 51%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_density.py::test_s2_1_negative_rejected[-1.0] XFAIL [ 52%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_density.py::test_s2_1_negative_rejected[-0.5] XFAIL [ 53%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_density.py::test_s2_2_zero_rejected XFAIL [ 54%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_density.py::test_s2_3_positive_spacing_scales[0.5] PASSED [ 55%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_density.py::test_s2_3_positive_spacing_scales[1.5] PASSED [ 56%]
+tests_sqe/partition/lower_tier/highway/test_vehicles_density.py::test_s2_3_positive_spacing_scales[2.0] PASSED [ 57%]
+tests_sqe/partition/lower_tier/merge/test_lanes_count.py::test_s3_1_non_positive_rejected[0] XFAIL [ 58%]
+tests_sqe/partition/lower_tier/merge/test_lanes_count.py::test_s3_1_non_positive_rejected[-1] XFAIL [ 59%]
+tests_sqe/partition/lower_tier/merge/test_lanes_count.py::test_s3_2_single_main_lane_no_lane_changes PASSED [ 60%]
+tests_sqe/partition/lower_tier/merge/test_lanes_count.py::test_s3_3_two_lanes_reward_normalized PASSED [ 60%]
+tests_sqe/partition/lower_tier/merge/test_lanes_count.py::test_s3_4_three_or_more_lanes_reward_normalized[3] XFAIL [ 61%]
+tests_sqe/partition/lower_tier/merge/test_lanes_count.py::test_s3_4_three_or_more_lanes_reward_normalized[4] XFAIL [ 62%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_1_non_positive_rejected[0] XFAIL [ 63%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_1_non_positive_rejected[-1] XFAIL [ 64%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_2_divides_15[1] PASSED [ 65%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_2_divides_15[2.5] PASSED [ 66%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_2_divides_15[3] PASSED [ 67%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_2_divides_15[5] PASSED [ 68%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_2_divides_15[15] PASSED [ 69%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_3_non_divisor_below_15[2] XFAIL [ 70%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_3_non_divisor_below_15[4] XFAIL [ 71%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_3_non_divisor_below_15[7] XFAIL [ 72%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_4_above_15[20] XFAIL [ 73%]
+tests_sqe/partition/lower_tier/merge/test_policy_frequency.py::test_s5_4_above_15[30] XFAIL [ 74%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_1_empty_rejected XFAIL [ 75%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[3] XFAIL [ 76%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[4] XFAIL [ 77%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_3_increasing_even[v0] PASSED [ 78%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_3_increasing_even[v1] PASSED [ 79%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_3_increasing_even[v2] PASSED [ 80%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_4_increasing_uneven[v0] XFAIL [ 80%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_4_increasing_uneven[v1] XFAIL [ 81%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_5_not_increasing_rejected[v0] XFAIL [ 82%]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_5_not_increasing_rejected[v1] XFAIL [ 83%]
+tests_sqe/partition/lower_tier/merge/test_vehicles_count.py::test_s1_1_negative_rejected[-1] XFAIL [ 84%]
+tests_sqe/partition/lower_tier/merge/test_vehicles_count.py::test_s1_1_negative_rejected[-14] XFAIL [ 85%]
+tests_sqe/partition/lower_tier/merge/test_vehicles_count.py::test_s1_2_zero_ramp_vehicle_only PASSED [ 86%]
+tests_sqe/partition/lower_tier/merge/test_vehicles_count.py::test_s1_3_positive_count[1] PASSED [ 87%]
+tests_sqe/partition/lower_tier/merge/test_vehicles_count.py::test_s1_3_positive_count[3] PASSED [ 88%]
+tests_sqe/partition/lower_tier/merge/test_vehicles_count.py::test_s1_3_positive_count[50] XFAIL [ 89%]
+tests_sqe/partition/top_tier/test_registry.py::test_registry_contains_32_highway_env_ids PASSED [ 90%]
+tests_sqe/partition/top_tier/test_registry.py::test_merge_generic_v1_entry_point PASSED [ 91%]
+tests_sqe/partition/top_tier/test_top_tier_g1.py::test_unregistered_environment_rejected[highwy-v0-NameNotFound] PASSED [ 92%]
+tests_sqe/partition/top_tier/test_top_tier_g1.py::test_unregistered_environment_rejected[highway-v9-VersionNotFound] PASSED [ 93%]
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g2_members_created_by_highway_module[highway-v0] PASSED [ 94%]
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g2_members_created_by_highway_module[highway-fast-v0] PASSED [ 95%]
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g3_members_created_by_merge_module[merge-v0] PASSED [ 96%]
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g3_members_created_by_merge_module[merge-v1] PASSED [ 97%]
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g3_members_created_by_merge_module[merge-generic-v0] PASSED [ 98%]
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g3_members_created_by_merge_module[merge-generic-v1] PASSED [ 99%]
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_registered_ids_per_module PASSED [100%]
+
+============================== warnings summary ===============================
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_2_single_speed_constant[3]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_2_single_speed_constant[4]
+  C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py:335: RuntimeWarning: invalid value encountered in scalar divide
+    x = (speed - self.target_speeds[0]) / (
+
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_2_single_speed_constant[3]
+tests_sqe/partition/lower_tier/highway/test_target_speeds.py::test_s6_2_single_speed_constant[4]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[3]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[4]
+  C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py:338: RuntimeWarning: invalid value encountered in cast
+    return np.int64(
+
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[3]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[4]
+  C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py:335: RuntimeWarning: divide by zero encountered in scalar divide
+    x = (speed - self.target_speeds[0]) / (
+
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[3]
+tests_sqe/partition/lower_tier/merge/test_target_speeds.py::test_s6_2_single_speed_constant[4]
+  C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\vehicle\controller.py:340: RuntimeWarning: invalid value encountered in scalar multiply
+    np.round(x * (self.target_speeds.size - 1)),
+
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g3_members_created_by_merge_module[merge-v0]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment merge-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests_sqe/partition/top_tier/test_top_tier_g2_g3.py::test_g3_members_created_by_merge_module[merge-generic-v0]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment merge-generic-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================ 56 passed, 49 xfailed, 12 warnings in 10.62s =================
