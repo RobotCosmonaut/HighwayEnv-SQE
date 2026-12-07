@@ -1,0 +1,5 @@
+# SQE tooling for HighwayEnv-SQE; supplements pyproject.toml.
+# Install the library first (PowerShell):  pip install -e ".[testing]"
+pytest==9.1.1
+coverage==7.17.0
+openpyxl==3.1.5

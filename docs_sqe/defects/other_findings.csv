@@ -1,0 +1,8 @@
+Finding,How Discovered,Severity
+"Merge accepts duration but ignores it (any unused config key is accepted silently, so a typo goes unnoticed)",Cross-environment comparison of partitions,Low (design)
+step() returns the same info dictionary object on consecutive steps,"Gymnasium's own environment checker, warning during the baseline run",Low (interface)
+Documentation inconsistency: the Environments table says Merge means merging onto the highway; the Merge page and the code have the ego vehicle on the main road,Checking the oracle against two documentation sources,Low (documentation)
+Published website lists 10 environments; repository docs at commit 37c84a3 list 11,Checking the oracle against two documentation sources,Low (documentation)
+"Baseline test suite needs scipy, which isn't a declared dependency",Setting up the baseline run,Low (build)
+Unverified: manual-control Up arrow sends LANE_LEFT without checking whether lane changes are enabled; possible KeyError,Code reading of graphics.py,Candidate; test before logging
+vehicles_density has no documented unit or valid range,Deriving epsilon for boundary testing of d,Low (documentation)

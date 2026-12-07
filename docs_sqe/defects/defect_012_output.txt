@@ -1,6 +1,6 @@
 D012: Negative vehicles_count accepted silently
-Generated: 2026-12-05 16:23:00
-Commit:    81e1ab251d14e1b162fdf051009b529bcb8a5ff0
+Generated: 2026-12-06 11:56:28
+Commit:    48dddbb5689ecd36807097ad2983c432353a0bce
 Platform:  Windows-11-10.0.26300-SP0, Python 3.14.9, gymnasium 1.4.0
 Input:     highway-v0, vehicles_count = -1
 Expected:  Rejected with an error identifying vehicles_count (S1.1)

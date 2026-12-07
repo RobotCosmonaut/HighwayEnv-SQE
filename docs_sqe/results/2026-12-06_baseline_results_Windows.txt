@@ -1,0 +1,293 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.9, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\dennyr\anaconda3\envs\highway-sqe\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\dennyr\Projects\HighwayEnv-SQE
+configfile: pyproject.toml
+collecting ... collected 201 items
+
+tests/envs/test_actions.py::test_action_type[action_config0] PASSED      [  0%]
+tests/envs/test_actions.py::test_action_type[action_config1] PASSED      [  0%]
+tests/envs/test_actions.py::test_action_type[action_config2] PASSED      [  1%]
+tests/envs/test_actions.py::test_discrete_action_speed_range[None-1.0-False] PASSED [  1%]
+tests/envs/test_actions.py::test_discrete_action_speed_range[None-1.0-True] PASSED [  2%]
+tests/envs/test_actions.py::test_discrete_action_speed_range[speed_range1-1.0-False] PASSED [  2%]
+tests/envs/test_actions.py::test_discrete_action_speed_range[speed_range1-1.0-True] PASSED [  3%]
+tests/envs/test_actions.py::test_discrete_action_speed_range[speed_range2--1.0-False] PASSED [  3%]
+tests/envs/test_actions.py::test_discrete_action_speed_range[speed_range2--1.0-True] PASSED [  4%]
+tests/envs/test_env_preprocessors.py::test_preprocessors PASSED          [  4%]
+tests/envs/test_finite_mdp.py::test_clip_position_clips_to_grid_bounds PASSED [  5%]
+tests/envs/test_finite_mdp.py::test_transition_model_via_fromfunction PASSED [  5%]
+tests/envs/test_finite_mdp.py::test_compute_ttc_grid_on_highway_env PASSED [  6%]
+tests/envs/test_finite_mdp.py::test_compute_ttc_grid_predicts_collision PASSED [  6%]
+tests/envs/test_gym.py::test_highway_api[exit-v0] PASSED                 [  7%]
+tests/envs/test_gym.py::test_highway_api[exit-v1] PASSED                 [  7%]
+tests/envs/test_gym.py::test_highway_api[highway-v0] PASSED              [  8%]
+tests/envs/test_gym.py::test_highway_api[highway-fast-v0] PASSED         [  8%]
+tests/envs/test_gym.py::test_highway_api[intersection-v0] PASSED         [  9%]
+tests/envs/test_gym.py::test_highway_api[intersection-v1] PASSED         [  9%]
+tests/envs/test_gym.py::test_highway_api[intersection-v2] PASSED         [ 10%]
+tests/envs/test_gym.py::test_highway_api[intersection-multi-agent-v0] PASSED [ 10%]
+tests/envs/test_gym.py::test_highway_api[intersection-multi-agent-v1] SKIPPED [ 11%]
+tests/envs/test_gym.py::test_highway_api[intersection-multi-agent-v2] SKIPPED [ 11%]
+tests/envs/test_gym.py::test_highway_api[lane-keeping-v0] PASSED         [ 12%]
+tests/envs/test_gym.py::test_highway_api[merge-v0] PASSED                [ 12%]
+tests/envs/test_gym.py::test_highway_api[merge-v1] PASSED                [ 13%]
+tests/envs/test_gym.py::test_highway_api[merge-generic-v0] PASSED        [ 13%]
+tests/envs/test_gym.py::test_highway_api[merge-generic-v1] PASSED        [ 14%]
+tests/envs/test_gym.py::test_highway_api[parking-v0] PASSED              [ 14%]
+tests/envs/test_gym.py::test_highway_api[parking-ActionRepeat-v0] PASSED [ 15%]
+tests/envs/test_gym.py::test_highway_api[parking-parked-v0] PASSED       [ 15%]
+tests/envs/test_gym.py::test_highway_api[racetrack-v0] PASSED            [ 16%]
+tests/envs/test_gym.py::test_highway_api[racetrack-v1] PASSED            [ 16%]
+tests/envs/test_gym.py::test_highway_api[racetrack-large-v0] PASSED      [ 17%]
+tests/envs/test_gym.py::test_highway_api[racetrack-large-v1] PASSED      [ 17%]
+tests/envs/test_gym.py::test_highway_api[racetrack-oval-v0] PASSED       [ 18%]
+tests/envs/test_gym.py::test_highway_api[racetrack-oval-v1] PASSED       [ 18%]
+tests/envs/test_gym.py::test_highway_api[roundabout-v0] PASSED           [ 19%]
+tests/envs/test_gym.py::test_highway_api[roundabout-v1] PASSED           [ 19%]
+tests/envs/test_gym.py::test_highway_api[roundabout-generic-v0] PASSED   [ 20%]
+tests/envs/test_gym.py::test_highway_api[roundabout-generic-v1] PASSED   [ 20%]
+tests/envs/test_gym.py::test_highway_api[two-way-v0] PASSED              [ 21%]
+tests/envs/test_gym.py::test_highway_api[u-turn-v0] PASSED               [ 21%]
+tests/envs/test_gym.py::test_highway_api[u-turn-v1] PASSED               [ 22%]
+tests/envs/test_gym.py::test_highway_api[random-road-v0] PASSED          [ 22%]
+tests/envs/test_gym.py::test_env_step[highway-v0] PASSED                 [ 23%]
+tests/envs/test_gym.py::test_env_step[merge-v0] PASSED                   [ 23%]
+tests/envs/test_gym.py::test_env_step[roundabout-v0] PASSED              [ 24%]
+tests/envs/test_gym.py::test_env_step[intersection-v0] PASSED            [ 24%]
+tests/envs/test_gym.py::test_env_step[intersection-v1] PASSED            [ 25%]
+tests/envs/test_gym.py::test_env_step[parking-v0] PASSED                 [ 25%]
+tests/envs/test_gym.py::test_env_step[two-way-v0] PASSED                 [ 26%]
+tests/envs/test_gym.py::test_env_step[lane-keeping-v0] PASSED            [ 26%]
+tests/envs/test_gym.py::test_env_step[racetrack-v0] PASSED               [ 27%]
+tests/envs/test_gym.py::test_env_reset_options PASSED                    [ 27%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[exit-v0-exit-v1] PASSED [ 28%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[merge-v0-merge-v1] PASSED [ 28%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[merge-generic-v0-merge-generic-v1] PASSED [ 29%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[roundabout-v0-roundabout-v1] PASSED [ 29%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[roundabout-generic-v0-roundabout-generic-v1] PASSED [ 30%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[racetrack-v0-racetrack-v1] PASSED [ 30%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[racetrack-large-v0-racetrack-large-v1] PASSED [ 31%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[racetrack-oval-v0-racetrack-oval-v1] PASSED [ 31%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[u-turn-v0-u-turn-v1] PASSED [ 32%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[intersection-v0-intersection-v2] PASSED [ 32%]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[intersection-multi-agent-v0-intersection-multi-agent-v2] PASSED [ 33%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[highway-v0] PASSED [ 33%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[merge-v0] PASSED [ 34%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[roundabout-v0] PASSED [ 34%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[intersection-v0] PASSED [ 35%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[intersection-v1] PASSED [ 35%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[parking-v0] PASSED [ 36%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[two-way-v0] PASSED [ 36%]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[racetrack-v0] PASSED [ 37%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[forkserver-highway_env:highway-v0] SKIPPED [ 37%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[forkserver-highway_env:highway-fast-v0] SKIPPED [ 38%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[forkserver-highway_env:merge-v0] SKIPPED [ 38%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[forkserver-highway_env:roundabout-v0] SKIPPED [ 39%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[forkserver-highway_env:intersection-v0] SKIPPED [ 39%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[forkserver-highway_env:parking-v0] SKIPPED [ 40%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[spawn-highway_env:highway-v0] PASSED [ 40%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[spawn-highway_env:highway-fast-v0] PASSED [ 41%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[spawn-highway_env:merge-v0] PASSED [ 41%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[spawn-highway_env:roundabout-v0] PASSED [ 42%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[spawn-highway_env:intersection-v0] PASSED [ 42%]
+tests/envs/test_multiprocessing.py::test_env_in_subprocess[spawn-highway_env:parking-v0] PASSED [ 43%]
+tests/envs/test_observations.py::test_observation_type[observation_config0] PASSED [ 43%]
+tests/envs/test_observations.py::test_observation_type[observation_config1] PASSED [ 44%]
+tests/envs/test_observations.py::test_occupancy_grid_shape_no_uint8_overflow PASSED [ 44%]
+tests/envs/test_observations.py::test_kinematics_vehicles_count_one PASSED [ 45%]
+tests/envs/test_randomroadenv.py::test_random_road_env PASSED            [ 45%]
+tests/envs/test_time.py::test_running_time PASSED                        [ 46%]
+tests/graphics/test_gym_render_mode.py::TestRenderModeDefaults::test_none_derives_offscreen PASSED [ 46%]
+tests/graphics/test_gym_render_mode.py::TestRenderModeDefaults::test_rgb_array_derives_offscreen PASSED [ 47%]
+tests/graphics/test_gym_render_mode.py::TestRenderModeDefaults::test_human_derives_onscreen PASSED [ 47%]
+tests/graphics/test_gym_render_mode.py::TestRenderModeDefaults::test_explicit_override_respected PASSED [ 48%]
+tests/graphics/test_gym_render_mode.py::TestRenderReturn::test_none_returns_none PASSED [ 48%]
+tests/graphics/test_gym_render_mode.py::TestRenderReturn::test_rgb_array_returns_ndarray PASSED [ 49%]
+tests/graphics/test_gym_render_mode.py::TestRenderReturn::test_human_returns_none PASSED [ 49%]
+tests/graphics/test_gym_render_mode.py::TestRenderReturn::test_rgb_array_with_window_still_returns_ndarray PASSED [ 50%]
+tests/graphics/test_gym_render_mode.py::TestRenderReturn::test_human_with_offscreen_returns_none PASSED [ 50%]
+tests/graphics/test_gym_render_mode.py::TestDeprecation::test_offscreen_env_var_emits_warning PASSED [ 51%]
+tests/graphics/test_render.py::test_render[highway-v0] PASSED            [ 51%]
+tests/graphics/test_render.py::test_render[merge-v0] PASSED              [ 52%]
+tests/graphics/test_render.py::test_obs_grayscale[highway-v0] PASSED     [ 52%]
+tests/graphics/test_render.py::test_obs_grayscale[merge-v0] PASSED       [ 53%]
+tests/graphics/test_render.py::test_render_lidar_observation[3] PASSED   [ 53%]
+tests/graphics/test_render.py::test_render_lidar_observation[16] PASSED  [ 54%]
+tests/graphics/test_render.py::test_render_lidar_observation[60] PASSED  [ 54%]
+tests/graphics/test_render.py::test_render_lidar_observation[61] PASSED  [ 55%]
+tests/graphics/test_render.py::test_render_lidar_observation[62] PASSED  [ 55%]
+tests/graphics/test_render.py::test_render_lidar_observation[123] PASSED [ 56%]
+tests/road/test_generator.py::test_generator[default] PASSED             [ 56%]
+tests/road/test_generator.py::test_generator[small] PASSED               [ 57%]
+tests/road/test_generator.py::test_generator[big_chaotic] PASSED         [ 57%]
+tests/road/test_generator.py::test_generator[fast] PASSED                [ 58%]
+tests/road/test_generator.py::test_generator[slow] PASSED                [ 58%]
+tests/road/test_generator.py::test_generator[wide] PASSED                [ 59%]
+tests/road/test_generator.py::test_generator[skinny] PASSED              [ 59%]
+tests/road/test_generator.py::test_generator[jittery] PASSED             [ 60%]
+tests/road/test_generator.py::test_generator[smooth] PASSED              [ 60%]
+tests/road/test_generator.py::test_generator[twisty] PASSED              [ 61%]
+tests/road/test_generator.py::test_generator[straight] PASSED            [ 61%]
+tests/road/test_generator.py::test_generator[hyperdense] PASSED          [ 62%]
+tests/road/test_generator.py::test_generator[sparse] PASSED              [ 62%]
+tests/road/test_generator.py::test_generator[deadly] PASSED              [ 63%]
+tests/road/test_neighbour_vehicles.py::TestSameSegmentNeighbours::test_front_and_rear_on_same_segment PASSED [ 63%]
+tests/road/test_neighbour_vehicles.py::TestSameSegmentNeighbours::test_no_neighbours PASSED [ 64%]
+tests/road/test_neighbour_vehicles.py::TestSameSegmentNeighbours::test_only_front PASSED [ 64%]
+tests/road/test_neighbour_vehicles.py::TestSameSegmentNeighbours::test_only_rear PASSED [ 65%]
+tests/road/test_neighbour_vehicles.py::TestSameSegmentNeighbours::test_connected_segments_ignored_by_default PASSED [ 65%]
+tests/road/test_neighbour_vehicles.py::TestConnectedLaneNeighbours::test_front_on_next_segment PASSED [ 66%]
+tests/road/test_neighbour_vehicles.py::TestConnectedLaneNeighbours::test_rear_on_previous_segment PASSED [ 66%]
+tests/road/test_neighbour_vehicles.py::TestConnectedLaneNeighbours::test_front_on_curve_segment PASSED [ 67%]
+tests/road/test_neighbour_vehicles.py::TestConnectedLaneNeighbours::test_closer_same_segment_preferred_over_next_segment PASSED [ 67%]
+tests/road/test_neighbour_vehicles.py::TestConnectedLaneNeighbours::test_both_connected_front_and_rear PASSED [ 68%]
+tests/road/test_neighbour_vehicles.py::TestConnectedLaneNeighbours::test_multi_lane_same_lane_id PASSED [ 68%]
+tests/road/test_neighbour_vehicles.py::TestEdgeCases::test_no_next_segment PASSED [ 69%]
+tests/road/test_neighbour_vehicles.py::TestEdgeCases::test_no_previous_segment PASSED [ 69%]
+tests/road/test_neighbour_vehicles.py::TestEdgeCases::test_vehicle_far_on_next_segment_detected PASSED [ 70%]
+tests/road/test_neighbour_vehicles.py::TestEdgeCases::test_lane_index_none_returns_none PASSED [ 70%]
+tests/road/test_partitioned_road.py::test_partitioned_road_network PASSED [ 71%]
+tests/road/test_road.py::test_network PASSED                             [ 71%]
+tests/road/test_road.py::test_network_to_from_config PASSED              [ 72%]
+tests/road/test_road.py::test_polylane PASSED                            [ 72%]
+tests/road/test_spline.py::TestRepresentative::test_exact_knots PASSED   [ 73%]
+tests/road/test_spline.py::TestRepresentative::test_midpoints PASSED     [ 73%]
+tests/road/test_spline.py::TestRepresentative::test_dense_interior PASSED [ 74%]
+tests/road/test_spline.py::TestRepresentative::test_scalar_input PASSED  [ 74%]
+tests/road/test_spline.py::TestRepresentative::test_single_element_array PASSED [ 75%]
+tests/road/test_spline.py::TestBorderline::test_first_knot PASSED        [ 75%]
+tests/road/test_spline.py::TestBorderline::test_last_knot PASSED         [ 76%]
+tests/road/test_spline.py::TestBorderline::test_epsilon_inside_left PASSED [ 76%]
+tests/road/test_spline.py::TestBorderline::test_epsilon_outside_left PASSED [ 77%]
+tests/road/test_spline.py::TestBorderline::test_epsilon_inside_right PASSED [ 77%]
+tests/road/test_spline.py::TestBorderline::test_epsilon_outside_right PASSED [ 78%]
+tests/road/test_spline.py::TestExtreme::test_large_extrapolation_left PASSED [ 78%]
+tests/road/test_spline.py::TestExtreme::test_large_extrapolation_right PASSED [ 79%]
+tests/road/test_spline.py::TestExtreme::test_two_point_interpolation PASSED [ 79%]
+tests/road/test_spline.py::TestExtreme::test_two_point_extrapolation PASSED [ 80%]
+tests/road/test_spline.py::TestExtreme::test_large_array PASSED          [ 80%]
+tests/road/test_spline.py::TestExtreme::test_negative_x_values PASSED    [ 81%]
+tests/road/test_spline.py::TestExtreme::test_mixed_extrapolation_array PASSED [ 81%]
+tests/road/test_spline.py::TestLinearSpline2DIntegration::test_call_at_origin PASSED [ 82%]
+tests/road/test_spline.py::TestLinearSpline2DIntegration::test_call_at_length PASSED [ 82%]
+tests/road/test_spline.py::TestLinearSpline2DIntegration::test_roundtrip_cartesian_frenet PASSED [ 83%]
+tests/road/test_spline.py::TestLinearSpline2DIntegration::test_call_midpoint PASSED [ 83%]
+tests/test_utils.py::test_rotated_rectangles_intersect PASSED            [ 84%]
+tests/test_utils.py::test_confidence_ellipsoid PASSED                    [ 84%]
+tests/test_utils.py::test_confidence_polytope PASSED                     [ 85%]
+tests/test_utils.py::test_is_valid_observation PASSED                    [ 85%]
+tests/test_utils.py::test_is_consistent_dataset_single_point PASSED      [ 86%]
+tests/test_utils.py::test_is_consistent_dataset_multiple_points PASSED   [ 86%]
+tests/test_utils.py::test_near_split_num_bins PASSED                     [ 87%]
+tests/test_utils.py::test_near_split_size_bins PASSED                    [ 87%]
+tests/test_utils.py::test_distance_to_circle_hit PASSED                  [ 88%]
+tests/test_utils.py::test_distance_to_circle_inside PASSED               [ 88%]
+tests/test_utils.py::test_distance_to_circle_miss PASSED                 [ 89%]
+tests/test_utils.py::test_distance_to_rect_intersection PASSED           [ 89%]
+tests/test_utils.py::test_distance_to_rect_no_intersection PASSED        [ 90%]
+tests/test_utils.py::test_solve_trinom PASSED                            [ 90%]
+tests/test_utils.py::test_update_config_allows_complete_nested_override PASSED [ 91%]
+tests/test_utils.py::test_update_config_check_missing_keys_message PASSED [ 91%]
+tests/test_utils.py::test_update_config_check_nested_path_message PASSED [ 92%]
+tests/test_utils.py::test_update_config_check_non_mapping_message PASSED [ 92%]
+tests/test_utils.py::test_update_config_propagates_check_error PASSED    [ 93%]
+tests/test_utils.py::test_update_config_check_multiagent_nested_configs PASSED [ 93%]
+tests/test_utils.py::test_update_config_check_multiagent_nested_features_range_message PASSED [ 94%]
+tests/vehicle/test_behavior.py::test_stop_before_obstacle[IDMVehicle] PASSED [ 94%]
+tests/vehicle/test_behavior.py::test_stop_before_obstacle[LinearVehicle] PASSED [ 95%]
+tests/vehicle/test_control.py::test_step PASSED                          [ 95%]
+tests/vehicle/test_control.py::test_lane_change PASSED                   [ 96%]
+tests/vehicle/test_control.py::test_speed_control PASSED                 [ 96%]
+tests/vehicle/test_dynamics.py::test_step PASSED                         [ 97%]
+tests/vehicle/test_dynamics.py::test_act PASSED                          [ 97%]
+tests/vehicle/test_dynamics.py::test_brake PASSED                        [ 98%]
+tests/vehicle/test_dynamics.py::test_front PASSED                        [ 98%]
+tests/vehicle/test_dynamics.py::test_collision PASSED                    [ 99%]
+tests/vehicle/test_uncertainty.py::test_partial PASSED                   [ 99%]
+tests/vehicle/test_uncertainty.py::test_predictor PASSED                 [100%]
+
+============================== warnings summary ===============================
+tests/envs/test_actions.py: 6 warnings
+tests/envs/test_gym.py: 5 warnings
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\utils\passive_env_checker.py:243: UserWarning: [33mWARN: The infos returned by `step` and the following `step` share an object, therefore, modifying one will modify the other. Environments should return new info data on every call as users commonly keep the data returned to them.[0m
+    logger.warn(
+
+tests/envs/test_gym.py::test_env_step[merge-v0]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[merge-v0-merge-v1]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[merge-v0]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[merge-v0]
+tests/graphics/test_render.py::test_render[merge-v0]
+tests/graphics/test_render.py::test_obs_grayscale[merge-v0]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment merge-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_env_step[roundabout-v0]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[roundabout-v0-roundabout-v1]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[roundabout-v0]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[roundabout-v0]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment roundabout-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_env_step[intersection-v0]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[intersection-v0-intersection-v2]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[intersection-v0]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[intersection-v0]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_env_step[intersection-v1]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[intersection-v1]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[intersection-v1]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v1 is out of date. You should consider upgrading to version `v2`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_env_step[racetrack-v0]
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[racetrack-v0-racetrack-v1]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[racetrack-v0]
+tests/envs/test_gym.py::test_env_vectorization__info_dtype_is_float[racetrack-v0]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment racetrack-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[exit-v0-exit-v1]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment exit-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[merge-generic-v0-merge-generic-v1]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment merge-generic-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[roundabout-generic-v0-roundabout-generic-v1]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment roundabout-generic-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[racetrack-large-v0-racetrack-large-v1]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment racetrack-large-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[racetrack-oval-v0-racetrack-oval-v1]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment racetrack-oval-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[u-turn-v0-u-turn-v1]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment u-turn-v0 is out of date. You should consider upgrading to version `v1`.[0m
+    logger.deprecation(
+
+tests/envs/test_gym.py::test_connected_lane_neighbour_versions[intersection-multi-agent-v0-intersection-multi-agent-v2]
+  C:\Users\dennyr\anaconda3\envs\highway-sqe\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-multi-agent-v0 is out of date. You should consider upgrading to version `v2`.[0m
+    logger.deprecation(
+
+tests/envs/test_randomroadenv.py::test_random_road_env
+  C:\Users\dennyr\Projects\HighwayEnv-SQE\tests\envs\test_randomroadenv.py:7: HighwayEnvExperimentalWarning: [31mhighway_env.envs:[0m The environment [<class 'highway_env.envs.random_road_env.RandomRoadEnv'>] is not yet stable in current version of HighwayEnv (1.12.2.dev0), expect breaking change in behaviour or API design.
+    env = RandomRoadEnv(render_mode="human")
+
+tests/graphics/test_gym_render_mode.py::TestRenderReturn::test_none_returns_none
+  C:\Users\dennyr\Projects\HighwayEnv-SQE\highway_env\envs\common\abstract.py:329: UserWarning: [33mWARN: You are calling render method without specifying any render mode. You can specify the render_mode at initialization, e.g. gym.make("highway-v0", render_mode="rgb_array")[0m
+    gym.logger.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] tests\envs\test_gym.py:56: Multi-Agent wrapper does not match api (<MultiAgentWrapper<OrderEnforcing<PassiveEnvChecker<MultiAgentIntersectionEnv<intersection-multi-agent-v1>>>>>).
+SKIPPED [1] tests\envs\test_gym.py:56: Multi-Agent wrapper does not match api (<MultiAgentWrapper<OrderEnforcing<PassiveEnvChecker<ConnectedLaneMultiAgentIntersectionEnv<intersection-multi-agent-v2>>>>>).
+SKIPPED [6] tests\envs\test_multiprocessing.py:49: forkserver not available on this platform
+=========== 193 passed, 8 skipped, 41 warnings in 418.84s (0:06:58) ===========

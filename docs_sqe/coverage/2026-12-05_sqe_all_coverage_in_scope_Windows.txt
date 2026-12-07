@@ -1,0 +1,9 @@
+﻿Name                                  Stmts   Miss Branch BrPart  Cover
+-----------------------------------------------------------------------
+highway_env\envs\common\abstract.py     230     91     66      8    52%
+highway_env\envs\common\action.py       145     57     36      5    56%
+highway_env\envs\highway_env.py          62      0     10      1    99%
+highway_env\envs\merge_env.py           138      2     10      0    99%
+highway_env\vehicle\controller.py       141     49     36      4    60%
+-----------------------------------------------------------------------
+TOTAL                                   716    199    158     18    66%
