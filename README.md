@@ -7,4 +7,9 @@ Autonomous and driver-assisted vehicles must make real-time decisions in highly 
 This project applies two formal testing techniques to the HighwayEnv library, specifically to the Highway and Merge environments. Test techniques utilized are Partition Testing and Finite State Machine analysis and testing. An initial boundary analysis was also performed. 
 
 
+| Item |	Value |
+| HighwayEnv Source |	https://github.com/Farama-Foundation/HighwayEnv | 
+| HighwayEnv-SQE Fork |	https://github.com/RobotCosmonaut/HighwayEnv-SQE |
+| Commit under test |	37c84a3, committed on 2026-10-17 and forked for testing on 2026-10-18 (full commit: 37c84a34cadcbfc17d61acf5196a89c380a56943) |
+| Working branch	| sqe-testing |
 
