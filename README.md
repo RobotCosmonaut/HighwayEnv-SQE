@@ -7,20 +7,4 @@ Autonomous and driver-assisted vehicles must make real-time decisions in highly 
 This project applies two formal testing techniques to the HighwayEnv library, specifically to the Highway and Merge environments. Test techniques utilized are Partition Testing and Finite State Machine analysis and testing. An initial boundary analysis was also performed. 
 
 
-***
-
-# HighwayEnv Project Information
-
-<p align="center">
-    <a href="https://highway-env.farama.org/" target="_blank">
-        <img src="https://highway-env.farama.org/main/_static/img/highway-text.png" width="500px" />
-    </a>
-</p>
-
-<p align="center">
-    <img src="https://highway-env.farama.org/main/_static/animations/highway-env.gif"><br/>
-    <em>An episode of one of the environments available in HighwayEnv.</em>
-</p>
-
-A collection of environments for autonomous driving and tactical decision-making tasks. Originally developed by [Edouard Leurent](https://github.com/eleurent) and currently maintained by [Jin Huang](https://github.com/Trenza1ore).
 
