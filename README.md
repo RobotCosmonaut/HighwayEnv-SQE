@@ -1,4 +1,4 @@
-# HighwayEnv SQE Testing
+# HighwayEnv Software Quality Engineering (SQE) Testing
 A Systematic Test-Based Analysis of Autonomous Driving and Decision-Making Simulations 
 based on the <a href="https://highway-env.farama.org/" target="_blank">HighwayEnv</a> project
 
